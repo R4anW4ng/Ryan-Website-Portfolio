@@ -653,3 +653,24 @@ p { margin: 0 0 1em; }
   body { background: #fff; color: #000; }
   .card, .cert, .timeline-card, .stats-grid > div { background: #fff; border-color: #ccc; }
 }
+
+/* Involvement */
+.involve-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.clubs {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+.clubs-title {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
