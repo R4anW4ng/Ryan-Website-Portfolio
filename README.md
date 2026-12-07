@@ -2,7 +2,7 @@
 
 Personal portfolio for Ryan Wang, a cybersecurity and cloud computing student in Singapore.
 
-**Live site:** https://r4anw4ng.github.io/Ryan-Website-Portfolio/ (after GitHub Pages is turned on, see below)
+**Live site:** https://r4anw4ng.github.io/Ryan-Website-Portfolio/
 
 ## What's here
 
