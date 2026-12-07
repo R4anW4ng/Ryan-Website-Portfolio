@@ -3,19 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'">
   <title>404 · Ryan Wang</title>
   <link rel="icon" href="/Ryan-Website-Portfolio/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/Ryan-Website-Portfolio/styles.css">
 </head>
 <body>
-  <main id="main" class="section contact">
-    <div class="container contact-inner">
-      <p class="section-tag">error 404</p>
-      <h1>Access denied… just kidding, this page doesn't exist.</h1>
-      <p class="contact-lede"><code>$ curl -I this-page</code> returned <code>404 Not Found</code>.</p>
-      <div class="contact-actions"><a class="btn btn-primary" href="/Ryan-Website-Portfolio/">Back to the portfolio</a></div>
-    </div>
+  <main id="main" class="contact">
+    <p class="sec-no tnum">404</p>
+    <h1 class="display display-md">Nothing here.</h1>
+    <p class="contact-lede"><code>GET</code> on this path returned <code>404 Not Found</code>. No flag hidden on this page, promise.</p>
+    <p><a class="link-arrow" href="/Ryan-Website-Portfolio/">Back to the portfolio</a></p>
   </main>
 </body>
 </html>
