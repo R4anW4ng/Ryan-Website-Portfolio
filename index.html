@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- GitHub Pages cannot set HTTP headers, so a strict CSP is set here. Everything is served from this site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Ryan Wang · Cybersecurity &amp; Cloud</title>
+  <meta name="description" content="Ryan Wang is a Singapore-based Enterprise Cloud Computing student at Republic Polytechnic focused on cybersecurity, cloud infrastructure and system administration. CCNA, Red Hat and AWS certified.">
+  <meta name="author" content="Ryan Wang">
+  <meta name="theme-color" content="#0a0f1a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ryan Wang · Cybersecurity &amp; Cloud Portfolio">
+  <meta property="og:description" content="Cloud computing student focused on cybersecurity, threat monitoring, Linux and network security. Singapore.">
+  <meta property="og:image" content="https://r4anw4ng.github.io/Ryan-Website-Portfolio/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Ryan Wang, back to top">
+        <span class="brand-prompt" aria-hidden="true">~$</span> ryan.wang
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Based in Singapore · Open to opportunities</p>
+          <h1 id="hero-title">Ryan Wang</h1>
+          <p class="hero-role">Cybersecurity &amp; Cloud Infrastructure</p>
+          <p class="hero-lede">
+            Second-year Enterprise Cloud Computing &amp; Management student at Republic Polytechnic.
+            I secure systems, monitor endpoints for threats, and run hands-on CTF workshops for fellow students.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/ryan-wang-10b439295" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="hero-badges" aria-label="Key certifications">
+            <li>Cisco CCNA</li>
+            <li>DevNet Associate</li>
+            <li>Red Hat Sys Admin I &amp; II</li>
+            <li>AWS Cloud Foundations</li>
+            <li>Google Cybersecurity</li>
+          </ul>
+        </div>
+
+        <div class="terminal" role="img" aria-label="Terminal window showing a profile summary: role, focus areas, certifications and status.">
+          <div class="terminal-bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <p>ryan@sg-node: ~</p>
+          </div>
+          <pre class="terminal-body" aria-hidden="true"><code><span class="t-prompt">$</span> whoami
+ryan.wang — cloud &amp; security student
+
+<span class="t-prompt">$</span> cat focus.txt
+→ threat monitoring &amp; endpoint security
+→ network security (Cisco, Nmap)
+→ Linux sysadmin (RHEL)
+→ AWS &amp; DevOps (Docker, Jenkins, Ansible)
+
+<span class="t-prompt">$</span> nmap --top-ports skills
+<span class="t-ok">open</span>  security-awareness   KnowBe4 · PhishER
+<span class="t-ok">open</span>  endpoint-defense     GravityZone
+<span class="t-ok">open</span>  automation           Python · SQL
+
+<span class="t-prompt">$</span> <span class="cursor"></span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats container" aria-label="Highlights">
+      <dl class="stats-grid">
+        <div><dt>Certifications</dt><dd>16</dd></div>
+        <div><dt>Years in cybersecurity roles</dt><dd>1+</dd></div>
+        <div><dt>Kaspersky challenge</dt><dd>3rd<span class="stat-sub">/100</span></dd></div>
+        <div><dt>CTF workshops run</dt><dd>StegoSprint</dd></div>
+      </dl>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="section-head">
+          <p class="section-tag">01 · about</p>
+          <h2 id="about-title">Security-minded, cloud-focused</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            Hello! I'm Ryan, a second-year student pursuing a Diploma in Enterprise Cloud Computing &amp; Management at
+            Republic Polytechnic, with a strong focus on cybersecurity and digital security. I have hands-on experience
+            securing systems and analysing threat logs, alongside internships in several cybersecurity roles.
+          </p>
+          <p>
+            I hold Cisco CCNA and DevNet Associate, Red Hat System Administration I and II, and AWS Academy Cloud
+            Foundations, and I've run cybersecurity workshops and CTF challenges for fellow students. I enjoy solving
+            problems and I'm always eager to collaborate and grow in tech.
+          </p>
+          <p>
+            Outside of academics I'm active in sports (I was Vice Captain of my school's boxing team) and I value teamwork.
+            My aim is to combine technical skill with a security focus to build impactful, meaningful solutions.
+          </p>
+          <ul class="facts">
+            <li><span>Location</span> Singapore</li>
+            <li><span>Languages</span> English (native) · Mandarin (basic)</li>
+            <li><span>Studying</span> Republic Polytechnic, 2025–2028</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">02 · skills</p>
+          <h2 id="skills-title">Toolkit</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="card">
+            <h3><span class="card-icon" aria-hidden="true">🛡</span> Security operations</h3>
+            <ul class="chips">
+              <li>Bitdefender GravityZone</li>
+              <li>Nmap</li>
+              <li>KnowBe4 Security Awareness</li>
+              <li>PhishER™</li>
+              <li>Cyber security risk</li>
+              <li>Incident response</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3><span class="card-icon" aria-hidden="true">🌐</span> Networking &amp; systems</h3>
+            <ul class="chips">
+              <li>Cisco networking (CCNA)</li>
+              <li>Network &amp; security admin</li>
+              <li>Linux (RHEL)</li>
+              <li>SQL databases</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3><span class="card-icon" aria-hidden="true">☁</span> Cloud &amp; DevOps</h3>
+            <ul class="chips">
+              <li>AWS</li>
+              <li>Docker</li>
+              <li>Jenkins</li>
+              <li>Ansible</li>
+              <li>CI/CD</li>
+              <li>Python</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3><span class="card-icon" aria-hidden="true">🤝</span> People</h3>
+            <ul class="chips">
+              <li>Leadership</li>
+              <li>Teamwork</li>
+              <li>Customer service</li>
+              <li>Cultural awareness</li>
+              <li>Workshop facilitation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">03 · experience</p>
+          <h2 id="experience-title">Where I've worked</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <p class="timeline-date"><time datetime="2025-11">Nov 2025</time> – Present</p>
+            <div class="timeline-card">
+              <h3>IT Support <span class="at">@ Hustle</span></h3>
+              <p class="timeline-place">Singapore</p>
+              <p>Support ICT training sessions by providing technical assistance for in-person and hybrid classes.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date"><time datetime="2024-10">Oct 2024</time> – <time datetime="2025-04">Apr 2025</time></p>
+            <div class="timeline-card">
+              <h3>Cybersecurity Freelance <span class="at">@ TC Acoustic</span></h3>
+              <p class="timeline-place">Singapore</p>
+              <ul>
+                <li>Provided ongoing cybersecurity and IT infrastructure support following my internship.</li>
+                <li>Monitored endpoints with Bitdefender GravityZone to identify malware and potential threats, and investigated endpoint security alerts.</li>
+                <li>Conducted weekly on-site IT asset verification to keep inventory accurate and compliant.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date"><time datetime="2024-04">Apr 2024</time> – <time datetime="2024-09">Sep 2024</time></p>
+            <div class="timeline-card">
+              <h3>Cybersecurity Specialist (Intern) <span class="at">@ TC Acoustic</span></h3>
+              <p class="timeline-place">Singapore</p>
+              <ul>
+                <li>Performed internal network assessments with Nmap, including port scanning and vulnerability identification.</li>
+                <li>Assisted with incident response across cybersecurity operations and IT infrastructure.</li>
+                <li>Supported the company's cybersecurity certification effort through infrastructure and security assessments.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date"><time datetime="2022-11">Nov 2022</time> – <time datetime="2024-04">Apr 2024</time></p>
+            <div class="timeline-card">
+              <h3>Retail Salesworker <span class="at">@ TC Acoustic</span></h3>
+              <p class="timeline-place">Singapore</p>
+              <p>Engaged customers to understand their needs and recommend suitable products. Served as Store IC, building strong relationships with store managers.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section class="section section-alt" id="activities" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">04 · activities</p>
+          <h2 id="activities-title">Workshops &amp; achievements</h2>
+        </div>
+        <div class="activity-grid">
+          <article class="card card-feature">
+            <p class="card-meta">2026 · RP HexTech</p>
+            <h3>StegoSprint Workshop &amp; CTF</h3>
+            <p>Designed and ran a hands-on steganography workshop and Capture The Flag challenge for Year 1 students, covering steganography vs cryptography and practical decoding techniques.</p>
+            <ul class="chips chips-sm"><li>Steganography</li><li>CTF design</li><li>Teaching</li></ul>
+          </article>
+          <article class="card card-feature">
+            <p class="card-meta">2025 · Kaspersky</p>
+            <h3>3rd place, Kaspersky Cybersecurity Training</h3>
+            <p>Placed 3rd out of 100 participants in the final challenge of a Kaspersky cybersecurity training session.</p>
+            <ul class="chips chips-sm"><li>Threat analysis</li><li>Competition</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications" aria-labelledby="certs-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">05 · certifications</p>
+          <h2 id="certs-title">Certifications</h2>
+        </div>
+        <div class="filter" role="group" aria-label="Filter certifications by issuer">
+          <button type="button" class="filter-btn" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="cisco">Cisco</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="redhat">Red Hat</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="aws">AWS</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="google">Google</button>
+          <button type="button" class="filter-btn" aria-pressed="false" data-filter="other">Other</button>
+        </div>
+        <p class="sr-only" id="cert-count" aria-live="polite"></p>
+        <ul class="cert-grid" id="cert-grid">
+          <li class="cert cert-key" data-issuer="cisco"><span class="cert-year">2026</span><span class="cert-name">CCNA: Switching, Routing, and Wireless</span><span class="cert-issuer">Cisco</span></li>
+          <li class="cert cert-key" data-issuer="redhat"><span class="cert-year">2026</span><span class="cert-name">Red Hat System Administration II</span><span class="cert-issuer">Red Hat</span></li>
+          <li class="cert cert-key" data-issuer="redhat"><span class="cert-year">2026</span><span class="cert-name">Red Hat System Administration I</span><span class="cert-issuer">Red Hat</span></li>
+          <li class="cert cert-key" data-issuer="aws"><span class="cert-year">2026</span><span class="cert-name">AWS Academy Graduate: Cloud Foundations</span><span class="cert-issuer">AWS</span></li>
+          <li class="cert cert-key" data-issuer="cisco"><span class="cert-year">2026</span><span class="cert-name">DevNet Associate</span><span class="cert-issuer">Cisco</span></li>
+          <li class="cert cert-key" data-issuer="google"><span class="cert-year">2026</span><span class="cert-name">Google Cybersecurity</span><span class="cert-issuer">Google</span></li>
+          <li class="cert" data-issuer="google"><span class="cert-year">2026</span><span class="cert-name">Linux and SQL</span><span class="cert-issuer">Google</span></li>
+          <li class="cert" data-issuer="other"><span class="cert-year">2026</span><span class="cert-name">JavaScript: Web Form Programming</span><span class="cert-issuer">LinkedIn</span></li>
+          <li class="cert" data-issuer="other"><span class="cert-year">2026</span><span class="cert-name">MongoDB CRUD Operations</span><span class="cert-issuer">MongoDB</span></li>
+          <li class="cert" data-issuer="cisco"><span class="cert-year">2026</span><span class="cert-name">Computer Hardware Basics</span><span class="cert-issuer">Cisco</span></li>
+          <li class="cert" data-issuer="cisco"><span class="cert-year">2025</span><span class="cert-name">Networking Basics</span><span class="cert-issuer">Cisco</span></li>
+          <li class="cert" data-issuer="other"><span class="cert-year">2025</span><span class="cert-name">Unit Testing &amp; Test Driven Development in Python</span><span class="cert-issuer">LinkedIn</span></li>
+          <li class="cert" data-issuer="other"><span class="cert-year">2025</span><span class="cert-name">NOH4TS Cracking into Cybersecurity</span><span class="cert-issuer">NOH4TS</span></li>
+          <li class="cert" data-issuer="other"><span class="cert-year">2024</span><span class="cert-name">Software Testing Foundations: Test Planning</span><span class="cert-issuer">LinkedIn</span></li>
+          <li class="cert" data-issuer="google"><span class="cert-year">2024</span><span class="cert-name">Connect and Protect: Networks and Network Security</span><span class="cert-issuer">Google</span></li>
+          <li class="cert" data-issuer="google"><span class="cert-year">2023</span><span class="cert-name">Foundations of Cybersecurity</span><span class="cert-issuer">Google</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-tag">06 · education</p>
+          <h2 id="education-title">Education</h2>
+        </div>
+        <div class="edu-grid">
+          <article class="card">
+            <p class="card-meta">2025 – 2028</p>
+            <h3>Diploma in Enterprise Cloud Computing &amp; Management</h3>
+            <p class="edu-school">Republic Polytechnic</p>
+          </article>
+          <article class="card">
+            <p class="card-meta">2023 – 2025</p>
+            <h3>Higher Nitec in Cyber &amp; Network Security</h3>
+            <p class="edu-school">Institute of Technical Education</p>
+          </article>
+          <article class="card">
+            <p class="card-meta">2019 – 2022</p>
+            <h3>N Levels</h3>
+            <p class="edu-school">St Andrew's Secondary School</p>
+            <ul class="chips chips-sm"><li>Vice Captain, Boxing Team</li><li>Vice Captain, Class of 2022</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="section-tag">07 · contact</p>
+        <h2 id="contact-title">Let's connect</h2>
+        <p class="contact-lede">
+          I'm open to internships, cybersecurity and cloud roles, and collaborating on CTFs or workshops.
+          The fastest way to reach me is email or LinkedIn.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:ryanwangsw@gmail.com">ryanwangsw@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/ryan-wang-10b439295" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span class="sr-only">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Ryan Wang · Singapore</p>
+      <p class="footer-note">Static site, no trackers, no cookies. <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>
